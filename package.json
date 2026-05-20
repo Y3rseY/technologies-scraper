@@ -1,0 +1,21 @@
+{
+  "name": "aplicatii-nodejs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@dsnp/parquetjs": "^1.8.7",
+    "got-scraping": "^4.2.1",
+    "parquetjs-lite": "^0.8.7",
+    "puppeteer": "^25.0.2",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
