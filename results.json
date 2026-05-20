@@ -1,0 +1,47 @@
+[
+  {
+    "target_url": "https://herbalwise.ie",
+    "scanned_at": "2026-05-20T13:31:35.829Z",
+    "is_shopify_store": true,
+    "is_headless": false,
+    "headless_details": [],
+    "detected_technologies": {
+      "shopify_modern_extensions": [],
+      "shopify_legacy_apps": [],
+      "native_shopify_pixels": [],
+      "external_third_party_services": [
+        "shop.app",
+        "zotabox.com",
+        "shopifysvc.com",
+        "googletagmanager.com",
+        "tiktok.com",
+        "merchant-center-analytics.goog",
+        "google-analytics.com"
+      ]
+    },
+    "native_shopify_pixels": []
+  },
+  {
+    "target_url": "https://unnames.com",
+    "scanned_at": "2026-05-20T13:31:35.800Z",
+    "is_shopify_store": true,
+    "is_headless": false,
+    "headless_details": [],
+    "detected_technologies": {
+      "shopify_modern_extensions": [],
+      "shopify_legacy_apps": [],
+      "native_shopify_pixels": [],
+      "external_third_party_services": [
+        "shop.app",
+        "jsdelivr.net",
+        "jquery.com",
+        "shopifysvc.com",
+        "googletagmanager.com",
+        "facebook.net",
+        "merchant-center-analytics.goog",
+        "google-analytics.com"
+      ]
+    },
+    "native_shopify_pixels": []
+  }
+]
